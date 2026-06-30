@@ -25,7 +25,7 @@ GitHub profile pins cannot fully fix work that was pushed only through `hans3211
 ## Role labels to keep consistent
 
 - Author / primary build: `GatePass System`, `HowConnect Web`, `HowConnect App`, `Insectra`.
-- Co-author: `Salinlahi`, `Gabay Halaman`, `StarQueen Web`, `GradeApp`, `Calphy Calculator`, `TerraSync`.
+- Co-author: `Salinlahi`, `Gabay Halaman`, `StarQueen Web`, `GradeApp` (`https://github.com/Axel0Tell/GradeApp`), `Calphy Calculator` (`https://github.com/divmendoza/CALPHY2_FinalProject`), `TerraSync`.
 - QA / bug hunting: `HanapLokal`.
 - Small authored tool: `ADVSTAT Regression Tool`.
 
