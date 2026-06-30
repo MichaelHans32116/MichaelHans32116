@@ -1,15 +1,8 @@
 # Hi, I'm Michael Hans G. Magbojos
 
-BSIT Student | DOST-SEI Scholar | Software Developer | AI Response Evaluation Fit
+BSIT Student | DOST-SEI Scholar | Software Developer
 
-I build practical software systems with a focus on Java fundamentals, backend workflows, database design, debugging, and full-stack collaboration. I am also interested in AI data annotation and response evaluation work, especially tasks that need careful reasoning, code analysis, rubric-based judgment, and clear feedback. I finished 6th overall with a perfect score in the ISITE CodeChum Java Programming Competition.
-
-## AI Evaluation Strengths
-
-- Reviewing AI answers for correctness, completeness, instruction following, and reasoning quality.
-- Checking code explanations, debugging steps, edge cases, and technical claims.
-- Writing concise feedback that explains what is wrong and how to improve it.
-- Following rubrics and constraints consistently across repeated evaluation tasks.
+I build practical software systems with a focus on Java fundamentals, backend workflows, database design, debugging, and full-stack collaboration. I also enjoy competitive programming and finished 6th overall with a perfect score in the ISITE CodeChum Java Programming Competition.
 
 ## Featured Work
 
@@ -29,7 +22,7 @@ I build practical software systems with a focus on Java fundamentals, backend wo
 
 ## Tech Stack
 
-`Java` `C++` `Python` `C#` `.NET 8` `JavaScript` `HTML` `CSS` `React Native` `MySQL` `SQL Server` `Batch Scripting` `AI Response Evaluation` `Debugging`
+`Java` `C++` `Python` `C#` `.NET 8` `JavaScript` `HTML` `CSS` `React Native` `MySQL` `SQL Server` `Batch Scripting` `Debugging`
 
 ## Contribution Trail
 
